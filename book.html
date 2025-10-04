@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book - Data Cinematography</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fixed Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="index.html" class="logo-link">
+                    <img src="img/logo/logo.png" alt="Data Cinematography Logo" class="logo">
+                    <span class="logo-text">DATA CINEMATOGRAPHY</span>
+                </a>
+            </div>
+            <div class="nav-right">
+                <input type="checkbox" id="hamburger-toggle" class="hamburger-toggle">
+                <label for="hamburger-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">←</a>
+                    <a href="latest.html" class="nav-link">Latest</a>
+                    <a href="book.html" class="nav-link active">Book</a>
+                    <a href="about.html" class="nav-link">About</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Book Title Section -->
+    <section class="hero-title-section">
+        <div class="container">
+            <h1><span class="title-bold">DATA CINEMATOGRAPHY</span></h1>
+            <h2 class="title-subtitle">Art & Science of Motion Data Visualization</h2>
+        </div>
+    </section>
+
+    <!-- Book Cover Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="img/book/golden-triangle.png" alt="Data Cinematography Book Cover" class="hero-bg-image" style="opacity: 1; filter: saturate(1);">
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="book-info">
+                <p class="book-description">Yes, we are writing a book on Data Cinematography. More on this soon!</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Notify button functionality
+        const notifyBtn = document.querySelector('.notify-btn');
+        notifyBtn.addEventListener('click', () => {
+            alert('Thank you for your interest! We\'ll notify you when the book becomes available.');
+        });
+    </script>
+</body>
+</html>
